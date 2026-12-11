@@ -1,0 +1,15 @@
+{
+  "name": "slim-google-proxy",
+  "version": "0.1.0",
+  "description": "Minimal zero-dependency Node.js proxy converting /v1/responses and /v1/messages to Google Gemini API format",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
